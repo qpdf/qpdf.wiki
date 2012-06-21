@@ -1,0 +1,1 @@
+This is the qpdf wiki.  It has been created initially as a place to track questions and answers about a specific project being done with qpdf.  If you have other ideas, contact me, and we can discuss.  Maybe this can become a general wiki for discussion about qpdf.
