@@ -7,9 +7,9 @@ This page contains some notes for people who are interested in contributing to q
 * There's not a rigid style.
 * Lexically, I prefer spaces to tabs, though older code uses tabs, and I'd rather avoid gratuitous whitespace change than fix it since unnecessary whitespace changes mess up `git annotate`, which I use heavily.
   * If you have to edit the line anyway, feel free to change tabs to spaces.
-  * Don't configure your editor to automatically convert tabs to spaces on saving -- pull requests will unnecessary whitespace changes will be rejected.
-* Try to keep lines with 80 columns.
-* Try to minic the bracing and indentation style that you see in the code.
+  * Don't configure your editor to automatically convert tabs to spaces on saving -- pull requests with unnecessary whitespace changes will be rejected.
+* Try to keep lines to within 80 columns.
+* Try to mimic the bracing and indentation style that you see in the code.
 * With the exception of some test files, it is safe to automatically strip trailing whitespace. I am careful to avoid it in my edits.
 
 # Testing
@@ -57,6 +57,6 @@ I do not require testing on pull requests, but they are appreciated, and I will 
 
 QPDF started as a work project in 2002. The first open source release was in 2008. While there have been a handful of contributors, the vast majority of the code was written by one person over many years as a side project.
 
-I maintain a very strong commitment to backward compatibility. As such, there are many apsects of the code that are showing their age. While I believe the codebase to have high quality, there are things that I would do differently if I were doing them from scratch today. Sometimes people will suggest changes that I like but can't accept for backward compatibility reasons.
+I maintain a very strong commitment to backward compatibility. As such, there are many aspects of the code that are showing their age. While I believe the codebase to have high quality, there are things that I would do differently if I were doing them from scratch today. Sometimes people will suggest changes that I like but can't accept for backward compatibility reasons.
 
-While I welcome contributions and am eager to collaborate with contributors, I have a high bar. I have to only accept things I'm willing to maintain over the long haul.
+While I welcome contributions and am eager to collaborate with contributors, I have a high bar. I only accept things I'm willing to maintain over the long haul, and I am happy to help people get submissions into that state.
