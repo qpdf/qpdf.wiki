@@ -99,4 +99,4 @@ possible to select the option globally or on a per input file basis.
 In order to avoid name clashes, it is currently planned to prepend a unique id for each input file
 to each destination name.
 
-(To comment, please go to the [discussion](https://github.com/qpdf/qpdf/discussions/1104)
+(To comment, please go to the [discussion](https://github.com/qpdf/qpdf/discussions/1104) )
