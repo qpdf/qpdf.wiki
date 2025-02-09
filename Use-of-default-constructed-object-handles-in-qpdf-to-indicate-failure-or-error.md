@@ -1,4 +1,4 @@
-It is expected that qpdf 11.10 will include an operator to convert object handles to bool.
+qpdf 11.10 includes an operator to convert object handles to bool.
 Uninitialized / default constructed object handles will evaluate to false. This note outlines how
 this operator can be used.
 
