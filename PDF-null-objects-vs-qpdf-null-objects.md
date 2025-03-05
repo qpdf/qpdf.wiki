@@ -32,7 +32,7 @@ short-lived and never seen by users of the qpdf library. To avoid the overhead o
 nulls, qpdf uses references to a single shared null object. This does not normally cause any
 problems, but it could if an attempt was made to mutate such a shared null.
 
-qpdf 12 will make a clearer distinction between these two types of null objects - there will be
+qpdf 13 will make a clearer distinction between these two types of null objects - there will be
 **mutable nulls** and **shared nulls**. In almost all existing situations, both types of null object
 will behave identically. The main differences are that
 
