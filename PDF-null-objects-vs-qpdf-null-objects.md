@@ -40,9 +40,7 @@ will behave identically. The main differences are that
 - shared nulls never have an owner (i.e. `getOwningQPDF` will always return a nullptr), and
 - attempts to set descriptions, offsets, etc. will be ignored by shared nulls.
 
-To implement shared nulls, qpdf 12 will use default constructed or uninitialized object handles. The
-`isInitialized` method will be removed, and for other methods such as `isNull`, `unparse`,
-`shallowCopy`, etc, uninitialized object handles will be treated as null objects.
+To implement shared nulls, qpdf 13 will use default constructed or uninitialized object handles. For backward compatibility, isInitialized() and isNull() will continue to behave as they do now. A new method null() will return true if the object is an actual null object or is uninitialized. For all other methods such as unparse, shallowCopy, etc, uninitialized object handles will be treated as null objects.
 
 Shared nulls can be distinguished from mutable nulls (or any other object) by converting them to
 a `bool` value - shared nulls will evaluate to `false`, all other objects to `true`.
